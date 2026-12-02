@@ -12,8 +12,8 @@
 
 const oeuvres = [
   { numero:"01", titre:"Sacré-Cœur, Paris", commentaire:"", images:[
-    ["assets/works/sacre-coeur-phanogramme.jpg","Sacré-Cœur — phanogramme"],
-    ["assets/works/sacre-coeur-dessin.jpg","Sacré-Cœur — dessin à l'encre et au lavis"],
+    ["assets/works/sacre-coeur-phanogramme.jpg","Sacré-Cœur — phanogramme — vendu"],
+    ["assets/works/sacre-coeur-dessin.jpg","Sacré-Cœur — dessin à l'encre et au lavis — vendu"],
     ["assets/works/sacre-coeur-photo.jpg","Sacré-Cœur — photographie"] ] },
   { numero:"02", titre:"Xàtiva, Espagne", commentaire:"", images:[
     ["assets/works/xativa-phanogramme.jpg","Xàtiva — phanogramme"],
@@ -40,7 +40,7 @@ const oeuvres = [
     ["assets/works/travaux-canal-intermediaire.jpg","Travaux sur le canal — état intermédiaire"],
     ["assets/works/travaux-canal-photo.jpg","Travaux sur le canal — photographie"] ] },
   { numero:"07", titre:"Bac Ha, Vietnam", commentaire:"", images:[
-    ["assets/works/bac-ha-final.jpg","Phanogramme de David Erlich — Bac Ha, Vietnam"],
+    ["assets/works/bac-ha-final.jpg","Phanogramme de David Erlich — Bac Ha, Vietnam — vendu"],
     ["assets/works/bac-ha-intermediaire.jpg","Bac Ha — style illustration"],
     ["assets/works/Bac-Ha-NB.jpg","Bac Ha — dessin en noir et blanc"],
     ["assets/works/bac-ha-photo.jpg","Bac Ha — photographie"] ] },
