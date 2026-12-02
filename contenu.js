@@ -69,7 +69,7 @@ const oeuvres = [
     ["assets/works/Tunis-NB.jpg","Tunis — état intermédiaire"],
     ["assets/works/Tunis-photo.jpg","Tunis — photographie"] ] },
   { numero:"14", titre:"Saint-Vincent-de-Paul", commentaire:"", images: [
-    ["assets/works/st-vincent-final.jpg","Phanogramme de David Erlich — Église Saint-Vincent-de-Paul — vendu"],
+    ["assets/works/st-vincent-final.jpg","Phanogramme de David Erlich — Église Saint Vincent de Paul — vendu"],
     ["assets/works/st-vincent-prephanogramme.jpg","Église Saint-Vincent-de-Paul — pré-phanogramme"],
     ["assets/works/st-vincent-sketch.jpg","Église Saint-Vincent-de-Paul — sketch"],
     ["assets/works/st-vincent-initial.jpg","Église Saint-Vincent-de-Paul — photographie"] ] },
