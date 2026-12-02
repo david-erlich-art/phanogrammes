@@ -11,7 +11,7 @@
    ============================================================ */
 
 const oeuvres = [
-  { numero:"01", titre:"Sacré-Cœur, Paris", commentaire:"", images:[
+  { numero:"01", titre:"Sacré-Cœur, Paris", commentaire:"réalisé pendant l'exposition de novembre qui se déroulait près du sacré coeur", images:[
     ["assets/works/sacre-coeur-phanogramme.jpg","Sacré-Cœur — phanogramme — vendu"],
     ["assets/works/sacre-coeur-dessin.jpg","Sacré-Cœur — dessin à l'encre et au lavis — vendu"],
     ["assets/works/sacre-coeur-photo.jpg","Sacré-Cœur — photographie"] ] },
@@ -30,17 +30,17 @@ const oeuvres = [
     ["assets/works/cascade-NV.jpg","Cascade — étude en noir et blanc"],
     ["assets/works/cascade-couleur.jpg","Cascade — étude en couleur"],
     ["assets/works/cascade-photo.jpg","Cascade — photographie"] ] },
-  { numero:"05", titre:"Esztergom, Hongrie", commentaire:"", images:[
+  { numero:"05", titre:"Esztergom, Hongrie", commentaire:"un des premiers phanogrammes qui utilise comme pivot de composition la couleur", images:[
     ["assets/works/esztergom-3.jpg","Phanogramme de David Erlich — Esztergom, Hongrie — vendu"],
     ["assets/works/esztergom-lavis.jpg","Esztergom — état intermédiaire au lavis"],
     ["assets/works/Esztergom-dessin.jpg","Esztergom — dessin"],
     ["assets/works/esztergom-photo.jpg","Esztergom — photographie"] ] },
-  { numero:"06", titre:"Travaux sur le canal Saint-Martin, Paris", commentaire:"", images:[
+  { numero:"06", titre:"Travaux sur le canal Saint-Martin, Paris", commentaire:"la photo original fournissait déjà une bonne partie e la palette", images:[
     ["assets/works/travaux-canal-final.jpg","Phanogramme de David Erlich — Travaux sur le canal Saint-Martin, Paris"],
     ["assets/works/travaux-canal-intermediaire.jpg","Travaux sur le canal — état intermédiaire"],
     ["assets/works/travaux-canal-photo.jpg","Travaux sur le canal — photographie"] ] },
-  { numero:"07", titre:"Bac Ha, Vietnam", commentaire:"", images:[
-    ["assets/works/bac-ha-final.jpg","Phanogramme de David Erlich — Bac Ha, Vietnam — vendu"],
+  { numero:"07", titre:"Bac Ha, Vietnam", commentaire:"Ce phanogramme est une reprise à l'identique d'une oeuvre plus ancienne et mal réalisée", images:[
+    ["assets/works/bac-ha-final.jpg","Phanogramme de David Erlich — Bac Ha, Vietnam — Réservé"],
     ["assets/works/bac-ha-intermediaire.jpg","Bac Ha — style illustration"],
     ["assets/works/Bac-Ha-NB.jpg","Bac Ha — dessin en noir et blanc"],
     ["assets/works/bac-ha-photo.jpg","Bac Ha — photographie"] ] },
@@ -60,16 +60,16 @@ const oeuvres = [
     ["assets/works/autoportrait-final.jpg","Phanogramme de David Erlich — Autoportrait"],
     ["assets/works/autoportrait-graphite.jpg","Autoportrait — graphite"],
     ["assets/works/autoportrait-lavis.jpg","Autoportrait — lavis"] ] },
-  { numero:"12", titre:"Baignade sur le canal Saint-Martin", commentaire:"", images: [
+  { numero:"12", titre:"Baignade sur le canal Saint-Martin", commentaire:"un phanogramme réalisé sans état intermédiaire", images: [
     ["assets/works/bains-parisiens.jpg","Phanogramme de David Erlich — Baignade sur le canal Saint-Martin — vendu"],
-    ["assets/works/bains-parisiens-NB.jpg","Baignade sur le canal Saint-Martin — état intermédiaire"],
+    ["assets/works/bains-parisiens-NB.jpg","Baignade sur le canal Saint-Martin — état post phanogramme"],
     ["assets/works/bains-parisiens-photo.jpg","Baignade sur le canal Saint-Martin — photographie (avec floutage)"] ] },
-  { numero:"13", titre:"Tunis", commentaire:"Dans ce phanogramme, l'image finale a été inversée par la volonté de rompre avec une certaine monotonie dans les compositions.", images: [
+  { numero:"13", titre:"Tunis", commentaire:"Dans ce phanogramme, l'image finale a été inversée par la volonté de rompre avec une certaine monotonie dans les compositions. L'acquéreuse l'a retournéee de nouveau.", images: [
     ["assets/works/tunis-final.jpg","Tunis — vendu"],
     ["assets/works/Tunis-NB.jpg","Tunis — état intermédiaire"],
     ["assets/works/Tunis-photo.jpg","Tunis — photographie"] ] },
   { numero:"14", titre:"Saint-Vincent-de-Paul", commentaire:"", images: [
-    ["assets/works/st-vincent-final.jpg","Phanogramme de David Erlich — Église Saint-Vincent-de-Paul"],
+    ["assets/works/st-vincent-final.jpg","Phanogramme de David Erlich — Église Saint-Vincent-de-Paul — vendu"],
     ["assets/works/st-vincent-prephanogramme.jpg","Église Saint-Vincent-de-Paul — pré-phanogramme"],
     ["assets/works/st-vincent-sketch.jpg","Église Saint-Vincent-de-Paul — sketch"],
     ["assets/works/st-vincent-initial.jpg","Église Saint-Vincent-de-Paul — photographie"] ] },
@@ -101,7 +101,7 @@ const oeuvres = [
   {
     numero: "18",
     titre: "Abbesses, Paris",
-    commentaire: "Quatre interprétations phanographiques des Abbesses, accompagnées de deux dessins préparatoires.",
+    commentaire: "Quatre interprétations phanographiques des Abbesses, accompagnées de deux dessins préparatoires. C'était le lieu de l'exposition",
     images: [
       ["assets/works/abbesses-ph-4.jpg","Abbesses — phanogramme IV"],
       ["assets/works/abbesses-ph-3.jpg","Abbesses — phanogramme III"],
