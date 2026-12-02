@@ -35,12 +35,12 @@ const oeuvres = [
     ["assets/works/esztergom-lavis.jpg","Esztergom — état intermédiaire au lavis"],
     ["assets/works/Esztergom-dessin.jpg","Esztergom — dessin"],
     ["assets/works/esztergom-photo.jpg","Esztergom — photographie"] ] },
-  { numero:"06", titre:"Travaux sur le canal Saint-Martin, Paris", commentaire:"la photo original fournissait déjà une bonne partie e la palette", images:[
+  { numero:"06", titre:"Travaux sur le canal Saint-Martin, Paris", commentaire:"la photo originale fournissait déjà une bonne partie de la palette", images:[
     ["assets/works/travaux-canal-final.jpg","Phanogramme de David Erlich — Travaux sur le canal Saint-Martin, Paris"],
     ["assets/works/travaux-canal-intermediaire.jpg","Travaux sur le canal — état intermédiaire"],
     ["assets/works/travaux-canal-photo.jpg","Travaux sur le canal — photographie"] ] },
   { numero:"07", titre:"Bac Ha, Vietnam", commentaire:"Ce phanogramme est une reprise à l'identique d'une oeuvre plus ancienne et mal réalisée", images:[
-    ["assets/works/bac-ha-final.jpg","Phanogramme de David Erlich — Bac Ha, Vietnam — Réservé"],
+    ["assets/works/bac-ha-final.jpg","Phanogramme de David Erlich — Bac Ha, Vietnam — vendu"],
     ["assets/works/bac-ha-intermediaire.jpg","Bac Ha — style illustration"],
     ["assets/works/Bac-Ha-NB.jpg","Bac Ha — dessin en noir et blanc"],
     ["assets/works/bac-ha-photo.jpg","Bac Ha — photographie"] ] },
