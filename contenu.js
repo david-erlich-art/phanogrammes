@@ -94,7 +94,7 @@ const oeuvres = [
     commentaire: "",
     images: [
       ["assets/works/Jemmapes-final.jpg","Phanogramme de David Erlich — Quai de Jemmapes, Paris"],
-      ["assets/works/Jemmapes-semi-final.jpg","Phanogramme intermédiaire — Quai de Jemmapes, Paris"],
+      ["assets/works/Jemmapes-semi-final.jpg","Phanogramme intermédiairede David Erlich — Quai de Jemmapes, Paris"],
       ["assets/works/jemmapes-NB.jpg","Quai de Jemmapes — dessin à l'encre et lavis"],
       ["assets/works/jemmapes-photo.jpeg","Quai de Jemmapes — photographie originale"]
     ]
@@ -115,17 +115,20 @@ const oeuvres = [
     numero: "19",
     titre: "Place Jacques-Bonsergent, Paris",
     commentaire: "",
-    images: [["assets/autres/le-metro.jpg", "Jacques Bonsergent"]]
-     images: [["assets/autres/jacques-bonsergent.jpg", "Jacques Bonsergent"]]
+    images: [["assets/autres/abbesses-lavis.jpg", "Encre et lavis — scène urbaine"]]
   },
   {
     numero: "20",
-    titre: "Canaux",
+    titre: "Darsena del Naviglio, Milan",
     commentaire: "",
     images: [["assets/autres/canal-nuit.jpg", "Aquarelle — paysage urbain nocturne"]]
-    images: [["assets/autres/canal-brume.jpg", "Canal Saint-Martin, Paris"]]
   },
- 
+  {
+    numero: "21",
+    titre: "Canal Saint-Martin, Paris",
+    commentaire: "",
+    images: [["assets/autres/canal-brume.jpg", "Aquarelle — canal dans la brume"]]
+  },
   {
     numero: "22",
     titre: "Porte de Versailles, Paris",
