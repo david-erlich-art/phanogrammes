@@ -115,7 +115,7 @@ const oeuvres = [
     numero: "19",
     titre: "Place Jacques-Bonsergent, Paris",
     commentaire: "",
-    images: [["assets/autres/abbesses-lavis.jpg", "Encre et lavis — scène urbaine"]]
+    images: [["assets/autres/le-metro.jpg", "Encre et lavis — scène urbaine"]]
   },
   {
     numero: "20",
