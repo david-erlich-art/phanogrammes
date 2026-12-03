@@ -14,3 +14,7 @@
 .work-header{border-top:0;padding-top:0;margin-bottom:18px}
 .work-image img,.work-image-single img{background:transparent}
 @media(max-width:650px){.work{padding:14px}.work-gallery{gap:26px}}
+
+/* Autres œuvres uniquement : une image sur toute la largeur de sa carte. */
+#autres-gallery .work-image-single { grid-column: 1 / -1; }
+#autres-gallery .work-image-single img { width: 100%; height: auto; object-fit: contain; }
