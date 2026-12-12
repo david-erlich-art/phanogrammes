@@ -11,72 +11,72 @@
    ============================================================ */
 
 const oeuvres = [
-  { numero:"01", titre:"Sacré-Cœur, Paris", commentaire:"réalisé pendant l'exposition de novembre qui se déroulait près du sacré coeur", images:[
+  { numero:"01", titre:"Saint-Andéol", commentaire:"", images:[
+    ["assets/works/saint-andeol-3(2).jpg","Phanogramme de David Erlich — Saint-Andéol"],
+    ["assets/works/saint-andelo-NB.jpg","Saint-Andéol — dessin à l'encre et au lavis"],
+    ["assets/works/saint-andeol-photo.jpeg","Saint-Andéol — photographie"] ] },
+  { numero:"02", titre:"Sacré-Cœur, Paris", commentaire:"réalisé pendant l'exposition de novembre qui se déroulait près du sacré coeur", images:[
     ["assets/works/sacre-coeur-phanogramme.jpg","Sacré-Cœur — phanogramme — vendu"],
     ["assets/works/sacre-coeur-dessin.jpg","Sacré-Cœur — dessin à l'encre et au lavis — vendu"],
     ["assets/works/sacre-coeur-photo.jpg","Sacré-Cœur — photographie"] ] },
-  { numero:"02", titre:"Xàtiva, Espagne", commentaire:"", images:[
+  { numero:"03", titre:"Xàtiva, Espagne", commentaire:"", images:[
     ["assets/works/xativa-phanogramme.jpg","Xàtiva — phanogramme"],
     ["assets/works/xativa-dessin.jpg","Xàtiva — dessin à l'encre et au lavis"],
     ["assets/works/xativa-photo.jpg","Xàtiva — photographie"] ] },
 
-  { numero:"03", titre:"Vallon des Auffes, Marseille", commentaire:"Un phanogramme classique avec un premier état à l'encre", images:[
+  { numero:"04", titre:"Vallon des Auffes, Marseille", commentaire:"Un phanogramme classique avec un premier état à l'encre", images:[
     ["assets/works/vallon-aquarelle.jpg","Phanogramme de David Erlich — Vallon des Auffes, Marseille — vendu"],
     ["assets/works/vallon-nb.jpg","Vallon des Auffes — état intermédiaire"],
     ["assets/works/vallon-photo.jpg","Vallon des Auffes — photographie"] ] },
-  { numero:"04", titre:"Cascade, Saint-Gervais-les-Bains", commentaire:"Le phanogramme le plus authentique, même s'il n'est pas spectaculaire ; la version noir et blanc mérite mieux qu'une qualification d'état intermédiaire.", images:[
+  { numero:"05", titre:"Cascade, Saint-Gervais-les-Bains", commentaire:"Le phanogramme le plus authentique, même s'il n'est pas spectaculaire ; la version noir et blanc mérite mieux qu'une qualification d'état intermédiaire.", images:[
     ["assets/works/cascade-iii.jpg","Phanogramme de David Erlich — Cascade, Saint-Gervais-les-Bains"],
     ["assets/works/cascade-encre.jpg","Cascade — lavis phanographique"],
     ["assets/works/cascade-NV.jpg","Cascade — étude en noir et blanc"],
     ["assets/works/cascade-couleur.jpg","Cascade — étude en couleur"],
     ["assets/works/cascade-photo.jpg","Cascade — photographie"] ] },
-  { numero:"05", titre:"Esztergom, Hongrie", commentaire:"un des premiers phanogrammes qui utilise comme pivot de composition la couleur", images:[
+  { numero:"06", titre:"Esztergom, Hongrie", commentaire:"un des premiers phanogrammes qui utilise comme pivot de composition la couleur", images:[
     ["assets/works/esztergom-3.jpg","Phanogramme de David Erlich — Esztergom, Hongrie — vendu"],
     ["assets/works/esztergom-lavis.jpg","Esztergom — état intermédiaire au lavis"],
     ["assets/works/Esztergom-dessin.jpg","Esztergom — dessin"],
     ["assets/works/esztergom-photo.jpg","Esztergom — photographie"] ] },
-  { numero:"06", titre:"Travaux sur le canal Saint-Martin, Paris", commentaire:"la photo originale fournissait déjà une bonne partie de la palette", images:[
+  { numero:"07", titre:"Travaux sur le canal Saint-Martin, Paris", commentaire:"la photo originale fournissait déjà une bonne partie de la palette", images:[
     ["assets/works/travaux-canal-final.jpg","Phanogramme de David Erlich — Travaux sur le canal Saint-Martin, Paris"],
     ["assets/works/travaux-canal-intermediaire.jpg","Travaux sur le canal — état intermédiaire"],
     ["assets/works/travaux-canal-photo.jpg","Travaux sur le canal — photographie"] ] },
-  { numero:"07", titre:"Bac Ha, Vietnam", commentaire:"Ce phanogramme est une reprise à l'identique d'une oeuvre plus ancienne et mal réalisée", images:[
+  { numero:"08", titre:"Bac Ha, Vietnam", commentaire:"Ce phanogramme est une reprise à l'identique d'une oeuvre plus ancienne et mal réalisée", images:[
     ["assets/works/bac-ha-final.jpg","Phanogramme de David Erlich — Bac Ha, Vietnam — vendu"],
     ["assets/works/bac-ha-intermediaire.jpg","Bac Ha — style illustration"],
     ["assets/works/Bac-Ha-NB.jpg","Bac Ha — dessin en noir et blanc"],
     ["assets/works/bac-ha-photo.jpg","Bac Ha — photographie"] ] },
-  { numero:"08", titre:"Rue de Lancry en hiver, Paris", commentaire:"", images:[
+  { numero:"09", titre:"Rue de Lancry en hiver, Paris", commentaire:"", images:[
     ["assets/works/lancry-hiver-final.jpg","Phanogramme de David Erlich — Rue de Lancry en hiver, Paris"],
     ["assets/works/lancry-hiver-intermediaire.jpg","Lancry, hiver — lavis"],
     ["assets/works/lancry-hiver-photo.jpg","Lancry, hiver — photographie"] ] },
-  { numero:"09", titre:"Quai de Jemmapes au printemps, Paris", commentaire:"", images:[
+  { numero:"10", titre:"Quai de Jemmapes au printemps, Paris", commentaire:"", images:[
     ["assets/works/printemps-final.jpg","Phanogramme de David Erlich — Quai de Jemmapes au printemps, Paris"],
     ["assets/works/printemps-intermediaire.jpg","Quai de Jemmapes — dessin"],
     ["assets/works/printemps-photo.jpg","Quai de Jemmapes — photographie"] ] },
-  { numero:"10", titre:"Rochers de Chausey", commentaire:"Ces rochers pouvaient pratiquement se suffire à eux-mêmes comme phanogramme.", images:[
+  { numero:"11", titre:"Rochers de Chausey", commentaire:"Ces rochers pouvaient pratiquement se suffire à eux-mêmes comme phanogramme.", images:[
     ["assets/works/chausey-final.jpg","Phanogramme de David Erlich — Rochers de Chausey"],
     ["assets/works/chausey-NB.jpg","Rochers de Chausey — phanogramme alternatif à l'encre"],
     ["assets/works/chausey-photo.jpg","Rochers de Chausey — photographie"] ] },
-  { numero:"11", titre:"Autoportrait", commentaire:"", images:[
+  { numero:"12", titre:"Autoportrait", commentaire:"", images:[
     ["assets/works/autoportrait-final.jpg","Phanogramme de David Erlich — Autoportrait"],
     ["assets/works/autoportrait-graphite.jpg","Autoportrait — graphite"],
     ["assets/works/autoportrait-lavis.jpg","Autoportrait — lavis"] ] },
-  { numero:"12", titre:"Baignade sur le canal Saint-Martin", commentaire:"un phanogramme réalisé sans état intermédiaire", images: [
+  { numero:"13", titre:"Baignade sur le canal Saint-Martin", commentaire:"un phanogramme réalisé sans état intermédiaire", images: [
     ["assets/works/bains-parisiens.jpg","Phanogramme de David Erlich — Baignade sur le canal Saint-Martin — vendu"],
     ["assets/works/bains-parisiens-NB.jpg","Baignade sur le canal Saint-Martin — état post phanogramme"],
     ["assets/works/bains-parisiens-photo.jpg","Baignade sur le canal Saint-Martin — photographie (avec floutage)"] ] },
-  { numero:"13", titre:"Tunis", commentaire:"Dans ce phanogramme, l'image finale a été inversée par la volonté de rompre avec une certaine monotonie dans les compositions. L'acquéreuse l'a retournéee de nouveau.", images: [
+  { numero:"14", titre:"Tunis", commentaire:"Dans ce phanogramme, l'image finale a été inversée par la volonté de rompre avec une certaine monotonie dans les compositions. L'acquéreuse l'a retournéee de nouveau.", images: [
     ["assets/works/tunis-final.jpg","Tunis — vendu"],
     ["assets/works/Tunis-NB.jpg","Tunis — état intermédiaire"],
     ["assets/works/Tunis-photo.jpg","Tunis — photographie"] ] },
-  { numero:"14", titre:"Saint-Vincent-de-Paul", commentaire:"", images: [
+  { numero:"15", titre:"Saint-Vincent-de-Paul", commentaire:"", images: [
     ["assets/works/st-vincent-final.jpg","Phanogramme de David Erlich — Église Saint Vincent de Paul — vendu"],
     ["assets/works/st-vincent-prephanogramme.jpg","Église Saint-Vincent-de-Paul — pré-phanogramme"],
     ["assets/works/st-vincent-sketch.jpg","Église Saint-Vincent-de-Paul — sketch"],
     ["assets/works/st-vincent-initial.jpg","Église Saint-Vincent-de-Paul — photographie"] ] },
-  { numero:"15", titre:"Hanoï", commentaire:"", images: [
-    ["assets/works/hanoi-final.jpg","Phanogramme de David Erlich — Hanoï"],
-    ["assets/works/hanoi-NB.jpg","Hanoï — pré-phanogramme"],
-    ["assets/works/hanoi-photo.jpg","Hanoï — photographie"] ] },
   {
     numero: "16",
     titre: "Château d'Eau, Paris",
