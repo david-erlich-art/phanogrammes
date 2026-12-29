@@ -126,7 +126,10 @@ const oeuvres = [
       ["assets/works/abbesses-2.jpg","Abbesses — dessin au lavis — vendu"],
       ["assets/works/abbesses-1.jpg","Abbesses — dessin à l'encre — vendu"]
     ]
-  },
+  }
+];
+
+const autresOeuvres = [
   { numero:"22", titre:"Sierra de Xàtiva, Espagne", commentaire:"", images:[
     ["assets/autres/sierra-de-xativa.webp", "Sierra de Xàtiva, Espagne — aquarelle"] ] },
   { numero:"23", titre:"Abbesses au crépuscule, Paris", commentaire:"", images:[
