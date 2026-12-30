@@ -134,26 +134,21 @@ const autresOeuvres = [
     ["assets/autres/sierra-de-xativa.jpg", "Sierra de Xàtiva, Espagne — aquarelle"] ] },
   { numero:"23", titre:"Abbesses au crépuscule, Paris", commentaire:"", images:[
     ["assets/autres/abbesses-crepuscule.jpg", "Abbesses au crépuscule, Paris — encre et aquarelle"] ] },
+ 
   {
     numero: "24",
-    titre: "Place Jacques-Bonsergent, Paris",
-    commentaire: "",
-    images: [["assets/autres/le-metro.jpg", "Encre et lavis — scène urbaine"]]
-  },
-  {
-    numero: "25",
     titre: "Darsena del Naviglio, Milan",
     commentaire: "",
     images: [["assets/autres/canal-nuit.jpg", "Aquarelle — paysage urbain nocturne"]]
   },
   {
-    numero: "26",
+    numero: "25",
     titre: "Canal Saint-Martin, Paris",
     commentaire: "",
     images: [["assets/autres/canal-brume.jpg", "Aquarelle — canal dans la brume"]]
   },
   {
-    numero: "27",
+    numero: "26",
     titre: "Porte de Versailles, Paris",
     commentaire: "",
     images: [["assets/autres/route-eau.jpg", "Aquarelle — route et reflets"]]
