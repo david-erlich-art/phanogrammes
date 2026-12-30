@@ -15,10 +15,12 @@ const oeuvres = [
     ["assets/works/saint-andeol-3(2).jpg","Phanogramme de David Erlich — Saint-Andéol — vendu"],
     ["assets/works/saint-andelo-NB.jpg","Saint-Andéol — dessin à l'encre et au lavis"],
     ["assets/works/saint-andeol-photo.jpeg","Saint-Andéol — photographie"] ] },
+
   { numero:"02", titre:"Richard-Lenoir, Paris", commentaire:"", images:[
     ["assets/works/richard-lenoir-2.jpg", "Richard-Lenoir, Paris — phanogramme II"],
     ["assets/works/richard-lenoir.jpg", "Richard-Lenoir, Paris — phanogramme I"],
     ["assets/works/richard-lenoir-photo.jpg", "Richard-Lenoir, Paris — photographie"] ] },
+
   { numero:"03", titre:"Sacré-Cœur, Paris", commentaire:"réalisé pendant l'exposition de novembre qui se déroulait près du sacré coeur", images:[
     ["assets/works/sacre-coeur-phanogramme.jpg","Sacré-Cœur — phanogramme — vendu"],
     ["assets/works/sacre-coeur-dessin.jpg","Sacré-Cœur — dessin à l'encre et au lavis — vendu"],
@@ -29,13 +31,15 @@ const oeuvres = [
     ["assets/works/jacques-bonsergent-3.jpg", "Place Jacques-Bonsergent, Paris — dessin au lavis"],
     ["assets/works/jacques-bonsergent-2.jpg", "Place Jacques-Bonsergent, Paris — dessin à l’encre"],
     ["assets/works/jacques-bonsergent-photo.jpg", "Place Jacques-Bonsergent, Paris — photographie"] ] },
-  { numero:"05", titre:"Porte de Vanves, Paris", commentaire:"", images:[
+  
+    { numero:"05", titre:"Porte de Vanves, Paris", commentaire:"", images:[
     ["assets/works/porte-de-vanves-4.jpg", "Porte de Vanves, Paris — phanogramme"],
     ["assets/works/porte-de-vanves-3.jpg", "Porte de Vanves, Paris — état intermédiaire III"],
-    ["assets/works/porte-de-vanves-2.jpg", "Porte de Vanves, Paris — état intermédiaire II"],
-    ["assets/works/porte-de-vanves.jpg", "Porte de Vanves, Paris — dessin à l’encre et au lavis"],
-    ["assets/works/porte-de-vanves-photo.jpg", "Porte de Vanves, Paris — photographie"] ] },
-  { numero:"06", titre:"Xàtiva, Espagne", commentaire:"", images:[
+    ["assets/works/porte-de-vanves-2.jpg", "porte de Vanves, Paris — état intermédiaire II"],
+    ["assets/works/porte-de-vanves.jpg", "porte de Vanves, Paris — dessin à l’encre et au lavis"],
+    ["assets/works/porte-de-vanves-photo.jpg", "porte de Vanves, Paris — photographie"] ] },
+  
+    { numero:"06", titre:"Xàtiva, Espagne", commentaire:"", images:[
     ["assets/works/xativa-phanogramme.jpg","Xàtiva — phanogramme"],
     ["assets/works/xativa-dessin.jpg","Xàtiva — dessin à l'encre et au lavis"],
     ["assets/works/xativa-photo.jpg","Xàtiva — photographie"] ] },
@@ -131,7 +135,7 @@ const oeuvres = [
 
 const autresOeuvres = [
   { numero:"22", titre:"Sierra de Xàtiva, Espagne", commentaire:"", images:[
-    ["assets/autres/sierra-de-xativa.jpg", "Sierra de Xàtiva, Espagne — aquarelle"] ] },
+    ["assets/autres/sierra-de-Xativa.jpg", "Sierra de Xàtiva, Espagne — aquarelle"] ] },
   { numero:"23", titre:"Abbesses au crépuscule, Paris", commentaire:"", images:[
     ["assets/autres/abbesses-crepuscule.jpg", "Abbesses au crépuscule, Paris — encre et aquarelle"] ] },
  
