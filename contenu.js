@@ -16,25 +16,25 @@ const oeuvres = [
     ["assets/works/saint-andelo-NB.jpg","Saint-Andéol — dessin à l'encre et au lavis"],
     ["assets/works/saint-andeol-photo.jpeg","Saint-Andéol — photographie"] ] },
   { numero:"02", titre:"Richard-Lenoir, Paris", commentaire:"", images:[
-    ["assets/works/richard-lenoir-2.webp", "Richard-Lenoir, Paris — phanogramme II"],
-    ["assets/works/richard-lenoir.webp", "Richard-Lenoir, Paris — phanogramme I"],
-    ["assets/works/richard-lenoir-photo.webp", "Richard-Lenoir, Paris — photographie"] ] },
+    ["assets/works/richard-lenoir-2.jpg", "Richard-Lenoir, Paris — phanogramme II"],
+    ["assets/works/richard-lenoir.jpg", "Richard-Lenoir, Paris — phanogramme I"],
+    ["assets/works/richard-lenoir-photo.jpg", "Richard-Lenoir, Paris — photographie"] ] },
   { numero:"03", titre:"Sacré-Cœur, Paris", commentaire:"réalisé pendant l'exposition de novembre qui se déroulait près du sacré coeur", images:[
     ["assets/works/sacre-coeur-phanogramme.jpg","Sacré-Cœur — phanogramme — vendu"],
     ["assets/works/sacre-coeur-dessin.jpg","Sacré-Cœur — dessin à l'encre et au lavis — vendu"],
     ["assets/works/sacre-coeur-photo.jpg","Sacré-Cœur — photographie"] ] },
   { numero:"04", titre:"Place Jacques-Bonsergent, Paris", commentaire:"", images:[
-    ["assets/works/jacques-bonsergent-final.webp", "Place Jacques-Bonsergent, Paris — phanogramme"],
-    ["assets/works/jacques-bonsergent.webp", "Place Jacques-Bonsergent, Paris — aquarelle nocturne"],
-    ["assets/works/jacques-bonsergent-3.webp", "Place Jacques-Bonsergent, Paris — dessin au lavis"],
-    ["assets/works/jacques-bonsergent-2.webp", "Place Jacques-Bonsergent, Paris — dessin à l’encre"],
-    ["assets/works/jacques-bonsergent-photo.webp", "Place Jacques-Bonsergent, Paris — photographie"] ] },
+    ["assets/works/jacques-bonsergent-final.jpg", "Place Jacques-Bonsergent, Paris — phanogramme"],
+    ["assets/works/jacques-bonsergent.jpg", "Place Jacques-Bonsergent, Paris — aquarelle nocturne"],
+    ["assets/works/jacques-bonsergent-3.jpg", "Place Jacques-Bonsergent, Paris — dessin au lavis"],
+    ["assets/works/jacques-bonsergent-2.jpg", "Place Jacques-Bonsergent, Paris — dessin à l’encre"],
+    ["assets/works/jacques-bonsergent-photo.jpg", "Place Jacques-Bonsergent, Paris — photographie"] ] },
   { numero:"05", titre:"Porte de Vanves, Paris", commentaire:"", images:[
-    ["assets/works/porte-de-vanves-4.webp", "Porte de Vanves, Paris — phanogramme"],
-    ["assets/works/porte-de-vanves-3.webp", "Porte de Vanves, Paris — état intermédiaire III"],
-    ["assets/works/porte-de-vanves-2.webp", "Porte de Vanves, Paris — état intermédiaire II"],
-    ["assets/works/porte-de-vanves.webp", "Porte de Vanves, Paris — dessin à l’encre et au lavis"],
-    ["assets/works/porte-de-vanves-photo.webp", "Porte de Vanves, Paris — photographie"] ] },
+    ["assets/works/porte-de-vanves-4.jpg", "Porte de Vanves, Paris — phanogramme"],
+    ["assets/works/porte-de-vanves-3.jpg", "Porte de Vanves, Paris — état intermédiaire III"],
+    ["assets/works/porte-de-vanves-2.jpg", "Porte de Vanves, Paris — état intermédiaire II"],
+    ["assets/works/porte-de-vanves.jpg", "Porte de Vanves, Paris — dessin à l’encre et au lavis"],
+    ["assets/works/porte-de-vanves-photo.jpg", "Porte de Vanves, Paris — photographie"] ] },
   { numero:"06", titre:"Xàtiva, Espagne", commentaire:"", images:[
     ["assets/works/xativa-phanogramme.jpg","Xàtiva — phanogramme"],
     ["assets/works/xativa-dessin.jpg","Xàtiva — dessin à l'encre et au lavis"],
@@ -131,9 +131,9 @@ const oeuvres = [
 
 const autresOeuvres = [
   { numero:"22", titre:"Sierra de Xàtiva, Espagne", commentaire:"", images:[
-    ["assets/autres/sierra-de-xativa.webp", "Sierra de Xàtiva, Espagne — aquarelle"] ] },
+    ["assets/autres/sierra-de-xativa.jpg", "Sierra de Xàtiva, Espagne — aquarelle"] ] },
   { numero:"23", titre:"Abbesses au crépuscule, Paris", commentaire:"", images:[
-    ["assets/autres/abbesses-crepuscule.webp", "Abbesses au crépuscule, Paris — encre et aquarelle"] ] },
+    ["assets/autres/abbesses-crepuscule.jpg", "Abbesses au crépuscule, Paris — encre et aquarelle"] ] },
   {
     numero: "24",
     titre: "Place Jacques-Bonsergent, Paris",
