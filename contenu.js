@@ -18,13 +18,14 @@ const oeuvres = [
 
   { numero:"02", titre:"Richard-Lenoir, Paris", commentaire:"", images:[
     ["assets/works/richard-lenoir-2.jpg", "Richard-Lenoir, Paris — phanogramme II"],
-    ["assets/works/Rich-lenoir.jpg", "Richard-Lenoir, Paris — phanogramme I"],
+    ["assets/works/richard-le-noir.jpg", "Richard-Lenoir, Paris — phanogramme I"],
     ["assets/works/richard-lenoir-photo.jpg", "Richard-Lenoir, Paris — photographie"] ] },
 
   { numero:"03", titre:"Sacré-Cœur, Paris", commentaire:"réalisé pendant l'exposition de novembre qui se déroulait près du sacré coeur", images:[
     ["assets/works/sacre-coeur-phanogramme.jpg","Sacré-Cœur — phanogramme — vendu"],
     ["assets/works/sacre-coeur-dessin.jpg","Sacré-Cœur — dessin à l'encre et au lavis — vendu"],
     ["assets/works/sacre-coeur-photo.jpg","Sacré-Cœur — photographie"] ] },
+    
   { numero:"04", titre:"Place Jacques-Bonsergent, Paris", commentaire:"", images:[
     ["assets/works/jacques-bonsergent-final.jpg", "Place Jacques-Bonsergent, Paris — phanogramme"],
     ["assets/works/jacques-bonsergent.jpg", "Place Jacques-Bonsergent, Paris — aquarelle nocturne"],
@@ -37,7 +38,7 @@ const oeuvres = [
     ["assets/works/porte-de-vanves-3.jpg", "Porte de Vanves, Paris — état intermédiaire III"],
     ["assets/works/porte-de-vanves-2.jpg", "porte de Vanves, Paris — état intermédiaire II"],
     ["assets/works/porte-de-Vanves.jpg", "porte de Vanves, Paris — dessin à l’encre et au lavis"],
-    ["assets/works/Porte-de-vanves-pho.jpg", "porte de Vanves, Paris — photographie"] ] },
+    ["assets/works/Porte-de-vanves-photo.jpeg", "porte de Vanves, Paris — photographie"] ] },
   
     { numero:"06", titre:"Xàtiva, Espagne", commentaire:"", images:[
     ["assets/works/xativa-phanogramme.jpg","Xàtiva — phanogramme"],
@@ -136,6 +137,7 @@ const oeuvres = [
 const autresOeuvres = [
   { numero:"22", titre:"Sierra de Xàtiva, Espagne", commentaire:"", images:[
     ["assets/autres/sierra-de-Xativa.jpg", "Sierra de Xàtiva, Espagne — aquarelle"] ] },
+    
   { numero:"23", titre:"Abbesses au crépuscule, Paris", commentaire:"", images:[
     ["assets/autres/abbesses-crepuscule.jpg", "Abbesses au crépuscule, Paris — encre et aquarelle"] ] },
  
@@ -149,7 +151,7 @@ const autresOeuvres = [
     numero: "25",
     titre: "Canal Saint-Martin, Paris",
     commentaire: "",
-    images: [["assets/autres/canal-brume.jpg", "Aquarelle — canal dans la brume"]]
+    images: [["assets/autres/canal-brume.jpg", "Pendant le footing du m"]]
   },
   {
     numero: "26",
