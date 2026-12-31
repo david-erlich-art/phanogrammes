@@ -18,7 +18,7 @@ const oeuvres = [
 
   { numero:"02", titre:"Richard-Lenoir, Paris", commentaire:"", images:[
     ["assets/works/richard-lenoir-2.jpg", "Richard-Lenoir, Paris — phanogramme II"],
-    ["assets/works/richard-lenoir.jpg", "Richard-Lenoir, Paris — phanogramme I"],
+    ["assets/works/Rich-lenoir.jpg", "Richard-Lenoir, Paris — phanogramme I"],
     ["assets/works/richard-lenoir-photo.jpg", "Richard-Lenoir, Paris — photographie"] ] },
 
   { numero:"03", titre:"Sacré-Cœur, Paris", commentaire:"réalisé pendant l'exposition de novembre qui se déroulait près du sacré coeur", images:[
@@ -36,8 +36,8 @@ const oeuvres = [
     ["assets/works/porte-de-vanves-4.jpg", "Porte de Vanves, Paris — phanogramme"],
     ["assets/works/porte-de-vanves-3.jpg", "Porte de Vanves, Paris — état intermédiaire III"],
     ["assets/works/porte-de-vanves-2.jpg", "porte de Vanves, Paris — état intermédiaire II"],
-    ["assets/works/porte-de-vanves.jpg", "porte de Vanves, Paris — dessin à l’encre et au lavis"],
-    ["assets/works/porte-de-vanves-photo.jpg", "porte de Vanves, Paris — photographie"] ] },
+    ["assets/works/porte-de-Vanves.jpg", "porte de Vanves, Paris — dessin à l’encre et au lavis"],
+    ["assets/works/Porte-de-vanves-pho.jpg", "porte de Vanves, Paris — photographie"] ] },
   
     { numero:"06", titre:"Xàtiva, Espagne", commentaire:"", images:[
     ["assets/works/xativa-phanogramme.jpg","Xàtiva — phanogramme"],
